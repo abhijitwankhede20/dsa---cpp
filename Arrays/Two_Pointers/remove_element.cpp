@@ -1,6 +1,7 @@
-
-
-
+// LeetCode 27 - Remove element
+// Approach: Two Pointer
+// TC: O(n)
+// SC: O(1)
 
 # include <bits/stdc++.h>
 using namespace std;
